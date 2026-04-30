@@ -1,0 +1,22 @@
+[tool.poetry]
+name = "065-lg1-top1-backend"
+version = "0.1.0"
+description = "Backend para agentes LangGraph"
+authors = ["Tu Nombre <tu@email.com>"]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.11"  # Esto arregla el error de Pydantic
+fastapi = "^0.110.0"
+uvicorn = {extras = ["standard"], version = "^0.27.0"}
+langgraph = "^1.1.10"
+langchain-openai = "^1.2.1"
+langchain-core = "^1.3.2"
+python-dotenv = "^1.0.0"
+pydantic = "^2.0.0"
+langgraph-prebuilt = "^1.0.12"
+langchain-ollama = "^1.1.0"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
